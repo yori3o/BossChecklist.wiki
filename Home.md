@@ -2,7 +2,7 @@ This article explains how the mod works and how to use it. This article is for v
 
 Content:
 
-  1. Client boss list
+  1. [[Client boss list|1. Client boss list]]
 
       1.1. JSON structure
 
