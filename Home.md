@@ -11,9 +11,9 @@ Content:
 
   2. [[Server boss ids list|2. Server boss ids list]]
 
-      2.1. [[JSON structure|2.2. Server list Json structure]]
+      2.1. [[JSON structure|2.1. Server list Json structure]]
 
-      2.2. [[How to add bosses|]]
+      2.2. [[How to add bosses|2.2. How to add bosses to server list]]
 
 
   3. Config
