@@ -18,8 +18,8 @@ Content:
 
   3. Config
 
-      3.1. [[Client|]]
+      3.1. [[Client|3.1 Client config]]
 
-      3.2. [[Server|]]
+      3.2. [[Server|3.2 Server config]]
 
-  4. [[Commands|]]
+  4. [[Commands|4. Commands]]
