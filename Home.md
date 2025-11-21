@@ -1,4 +1,4 @@
-This article explains how the mod works and how to use it. This article is for version 2.0.0 beta.
+This article explains how the mod works and how to use it. This article is for version 2.3.1.
 
 Content:
 
