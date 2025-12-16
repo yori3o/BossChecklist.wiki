@@ -1,4 +1,4 @@
-This article explains how the mod works and how to use it. This article is for version 3.1.q.
+This article explains how the mod works and how to use it. This article is for version 3.1.3.
 
 Content:
 
