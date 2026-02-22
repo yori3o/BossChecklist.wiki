@@ -1,3 +1,9 @@
+If you don't need details, take a look at [[A quick guide to adding or editing bosses|A quick guide to adding or editing bosses]].
+
+
+
+***
+
 This article explains how the mod works and how to use it. This article is for version 3.4.0.
 
 Content:
