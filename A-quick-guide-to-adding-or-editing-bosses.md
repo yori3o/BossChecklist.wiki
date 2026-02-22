@@ -1,7 +1,7 @@
 1. Download a [template](https://github.com/yori3o/BossChecklist/blob/1.21.1/addon-example.jar) that adds a pig as a boss by default.
 
 2. Find bosses.json in the assets section.
-- If you want to add a new boss, specify all the required fields according to the [structure](https://github.com/yori3o/BossChecklist/wiki/1.1-Client-list-Json-structure), replacing pig.
+- If you want to add a new boss, specify all the desired fields according to the [structure](https://github.com/yori3o/BossChecklist/wiki/1.1-Client-list-Json-structure), replacing pig.
 - If you want to edit an existing one, specify the desired id and the "replace" field, which indicates whether your fields will be merged or replaced with the old ones.
 
 3. Adjust the scale and y_offset if the boss model is offset. If it's broken, enable "broken_model" and place a square png in textures/bosses with the same name as the boss ID, but replacing the ":" with "_".
