@@ -12,14 +12,10 @@ Content:
 
       1.1. [[JSON structure|1.1 Client list Json structure]]
 
-      1.2. [[How to add bosses|1.2. How to add bosses to client list]]
-
 
   2. [[Server boss ids list|2. Server boss ids list]]
 
       2.1. [[JSON structure|2.1. Server list Json structure]]
-
-      2.2. [[How to add bosses|2.2. How to add bosses to server list]]
 
 
   3. Config
