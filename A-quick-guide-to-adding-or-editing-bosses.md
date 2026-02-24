@@ -4,7 +4,7 @@
 - If you want to add a new boss, specify all the desired fields according to the [structure](https://github.com/yori3o/BossChecklist/wiki/1.1-Client-list-Json-structure), replacing pig.
 - If you want to edit an existing one, specify the desired id and the "replace" field, which indicates whether your fields will be merged or replaced with the old ones.
 
-3. Adjust the scale and y_offset if the boss model is offset. If it's broken, enable "broken_model" and place a square png in textures/bosses with the same name as the boss ID, but replacing the ":" with "_".
+3. Adjust the scale and y_offset so the boss is in its proper place and doesn't extend beyond the GUI. Unfortunately, this can't be done automatically. If it's broken, enable "broken_model" and place a square png in textures/bosses with the same name as the boss ID, but replacing the ":" with "_".
 
 4. Find en_us.json and add the boss's name, mod name, and spawn info, replacing the pig. You can also add any other translation.
 
