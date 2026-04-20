@@ -18,10 +18,4 @@ Content:
       2.1. [[JSON structure|2.1. Server list Json structure]]
 
 
-  3. Config
-
-      3.1. [[Client|3.1 Client config]]
-
-      3.2. [[Server|3.2 Server config]]
-
-  4. [[Commands|4. Commands]]
+ 3. [[Commands|3. Commands]]
