@@ -1,3 +1,8 @@
+### As of version 5.0.0, the mod has a built-in menu for adding new bosses, so this wiki is mostly out of date.
+
+
+***
+
 If you don't need details, take a look at [[A quick guide to adding or editing bosses|A quick guide to adding or editing bosses]].
 
 
